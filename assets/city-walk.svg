@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 248" width="1200" height="248" role="img" aria-labelledby="title description">
+  <title id="title">Maverick — Time is the answer to everything.</title>
+  <desc id="description">An illustrated city walk leads from a piano past two courts and across the river to a place to eat.</desc>
+  <defs>
+    <linearGradient id="night" x2="100%" y2="25%">
+      <stop stop-color="#0c1d31"/><stop offset="1" stop-color="#123449"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="#0c1d31"/><stop offset=".33" stop-color="#0c1d31"/><stop offset=".57" stop-color="#0c1d31" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="blocks" width="155" height="112" patternUnits="userSpaceOnUse">
+      <path d="M0 0H155V112H0Z" fill="none" stroke="#3d5f70" stroke-width="4"/>
+      <path d="M0 72H155M42 0V72M115 0V112M72 72V112M42 28H115" fill="none" stroke="#345466" stroke-width="1.6"/>
+      <path d="M6 6h30v60H6zM48 34h61v32H48zM121 6h28v104h-28zM6 79h59v27H6z" fill="#26465a" opacity=".64"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="248" rx="18"/></clipPath>
+    <path id="river" d="M870 -40C871 41 1008 29 1011 91S877 174 920 298"/>
+    <g id="court" stroke="#b6ecd9" stroke-width="1.6">
+      <rect x="0" y="0" width="111" height="54" fill="#227766"/>
+      <path d="M0 7H111M0 47H111M26 7V47M85 7V47M26 27H85" fill="none"/>
+      <path d="M55.5 -3V57" stroke="white" stroke-width="2.4"/>
+    </g>
+    <g id="tree"><circle r="6" fill="#307269"/><circle cx="-1.5" cy="-2" r="4.5" fill="#50a18a"/></g>
+    <path id="walk" d="M541 161H687Q699 161 699 149V102Q699 90 711 90H790Q798 90 805 97L869 161H1022Q1035 161 1035 148V119Q1035 107 1047 107H1110"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="248" fill="url(#night)"/>
+    <g transform="rotate(-11 850 124)">
+      <rect x="313" y="-138" width="1030" height="546" fill="url(#blocks)"/>
+      <path d="M631 -30L992 331M488 325L839 -26M1002 303L1291 14" stroke="#183749" stroke-width="19"/>
+      <path d="M631 -30L992 331M488 325L839 -26M1002 303L1291 14" stroke="#446578" stroke-width="2.5"/>
+      <path d="M706 0H772V68H706ZM1089 115H1196V217H1089Z" fill="#184d4d"/>
+    </g>
+    <use href="#river" fill="none" stroke="#365f78" stroke-width="51"/>
+    <use href="#river" fill="none" stroke="#174865" stroke-width="45"/>
+    <use href="#river" fill="none" stroke="#20668a" stroke-width="31"/>
+    <path d="M964 19l-12 31M911 161h94" stroke="#132e40" stroke-width="23"/>
+    <path d="M964 19l-12 31M911 161h94" stroke="#73929d" stroke-width="15"/>
+    <path d="M964 19l-12 31M911 161h94" stroke="#2d4c5c" stroke-width="10"/>
+    <g transform="rotate(-11 773 205)">
+      <rect x="706" y="111" width="137" height="151" rx="6" fill="#15554e"/>
+      <use href="#court" x="719" y="122"/>
+      <use href="#court" x="719" y="193"/>
+      <path d="M708 184H841" stroke="#347c70" stroke-width="3"/>
+    </g>
+    <g>
+      <use href="#tree" x="692" y="205"/><use href="#tree" x="696" y="221"/><use href="#tree" x="700" y="237"/>
+      <use href="#tree" x="843" y="167"/><use href="#tree" x="846" y="182"/><use href="#tree" x="850" y="197"/>
+      <use href="#tree" x="1081" y="154"/><use href="#tree" x="1099" y="151"/><use href="#tree" x="1116" y="148"/>
+      <use href="#tree" x="1168" y="202"/><use href="#tree" x="1152" y="209"/><use href="#tree" x="1174" y="217"/>
+    </g>
+    <rect width="1200" height="248" fill="url(#fade)"/>
+    <use href="#walk" fill="none" stroke="#0d2130" stroke-width="14" stroke-linecap="round"/>
+    <use href="#walk" fill="none" stroke="#69ebd5" stroke-width="6" stroke-linecap="round"/>
+    <g fill="#f6f8ef" stroke="#0d2535" stroke-width="4">
+      <circle cx="541" cy="161" r="9"/><circle cx="699" cy="125" r="8"/><circle cx="887" cy="161" r="8"/><circle cx="1110" cy="107" r="9"/>
+    </g>
+    <g transform="translate(550 79) rotate(-11 59 31)">
+      <rect x="-6" y="-6" width="127" height="70" rx="7" fill="#0c1d31" stroke="#547284" stroke-width="2"/>
+      <rect width="115" height="58" fill="#f6f4e9" rx="3"/>
+      <path d="M16 0V58M33 0V58M49 0V58M66 0V58M82 0V58M99 0V58" stroke="#112637" stroke-width="2"/>
+      <path d="M16 0V34M33 0V34M66 0V34M82 0V34M99 0V34" stroke="#102536" stroke-width="10"/>
+    </g>
+    <g transform="translate(1110 56)">
+      <path d="M0 47C-7 39 -34 14 -34 -1A34 34 0 1 1 34 -1C34 14 7 39 0 47Z" fill="#ffac63" stroke="#112536" stroke-width="4"/>
+      <path d="M-14 -13V-2Q-14 4 -9 4Q-4 4 -4 -2V-13M-9 -13V16M12 16V-13Q4 -9 4 4H12" stroke="#142b38" stroke-width="3.3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="58" y="125" font-family="Arial,Helvetica,sans-serif" font-size="86" font-weight="700" letter-spacing="-3" fill="#f7f7f0">Maverick<tspan fill="#69ebd5">.</tspan></text>
+    <text x="62" y="180" font-family="Georgia,serif" font-style="italic" font-size="31" fill="#c7e0e9">Time is the answer to everything.</text>
+  </g>
+</svg>
